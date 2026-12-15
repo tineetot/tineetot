@@ -46,55 +46,55 @@
       <rect
         x="0"
         y="48"
-        width="277.17300619610114"
+        width="275.4937823501804"
         height="10"
         fill="#D96C86"
       />
     
       <rect
-        x="277.17300619610114"
+        x="275.4937823501804"
         y="48"
-        width="115.2908951735633"
+        width="114.59241726963633"
         height="10"
         fill="#F4ACB7"
       />
     
       <rect
-        x="392.4639013696644"
+        x="390.08619961981674"
         y="48"
-        width="56.36413870570332"
+        width="58.10543162273402"
         height="10"
         fill="#B5839A"
       />
     
       <rect
-        x="448.82804007536777"
+        x="448.1916312425508"
         y="48"
-        width="49.9309959055004"
+        width="50.817258831831396"
         height="10"
         fill="#A65370"
       />
     
       <rect
-        x="498.7590359808682"
+        x="499.0088900743822"
         y="48"
-        width="18.39141423291543"
+        width="18.279991761571786"
         height="10"
         fill="#E8B9C5"
       />
     
       <rect
-        x="517.1504502137836"
+        x="517.2888818359539"
         y="48"
-        width="16.58455775780854"
+        width="16.4840819385967"
         height="10"
         fill="#C77D98"
       />
     
       <rect
-        x="533.7350079715922"
+        x="533.7729637745506"
         y="48"
-        width="6.264992028407846"
+        width="6.22703622544941"
         height="10"
         fill="#8E647D"
       />
@@ -112,7 +112,7 @@
         x="20"
         y="97"
         class="legend"
-      >Java 51.33%</text>
+      >Java 51.02%</text>
     
       <circle
         cx="306"
@@ -124,7 +124,7 @@
         x="320"
         y="97"
         class="legend"
-      >TypeScript 21.35%</text>
+      >TypeScript 21.22%</text>
     
       <circle
         cx="6"
@@ -136,7 +136,7 @@
         x="20"
         y="127"
         class="legend"
-      >JavaScript 10.44%</text>
+      >JavaScript 10.76%</text>
     
       <circle
         cx="306"
@@ -148,7 +148,7 @@
         x="320"
         y="127"
         class="legend"
-      >CSS 9.25%</text>
+      >CSS 9.41%</text>
     
       <circle
         cx="6"
@@ -160,7 +160,7 @@
         x="20"
         y="157"
         class="legend"
-      >HTML 3.41%</text>
+      >HTML 3.39%</text>
     
       <circle
         cx="306"
@@ -172,7 +172,7 @@
         x="320"
         y="157"
         class="legend"
-      >Python 3.07%</text>
+      >Python 3.05%</text>
     
       <circle
         cx="6"
@@ -184,6 +184,6 @@
         x="20"
         y="187"
         class="legend"
-      >Shell 1.16%</text>
+      >Shell 1.15%</text>
     
 </svg>
