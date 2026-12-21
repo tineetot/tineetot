@@ -62,20 +62,20 @@ Outside of coding, I enjoy gaming, creative projects, and finding new things to 
   <img src="https://img.shields.io/badge/Android_Studio-161B22?style=flat-square&logo=androidstudio&logoColor=F4ACB7" />
   <img src="https://img.shields.io/badge/Git-161B22?style=flat-square&logo=git&logoColor=F4ACB7" />
   <img src="https://img.shields.io/badge/GitHub-161B22?style=flat-square&logo=github&logoColor=F4ACB7" />
-  <img src="https://img.shields.io/badge/MySQL_Workbench-161B22?style=flat-square&logo=mysql&logoColor=F4ACB7" />
-  <img src="https://img.shields.io/badge/Google_Colab-161B22?style=flat-square&logo=googlecolab&logoColor=F4ACB7" />
+  <img src="https://img.shields.io/badge/GitHub_Desktop-161B22?style=flat-square&logo=githubdesktop&logoColor=F4ACB7" />
+  <img src="https://img.shields.io/badge/Git_Bash-161B22?style=flat-square&logo=gitforwindows&logoColor=F4ACB7" />
+  <img src="https://img.shields.io/badge/npm-161B22?style=flat-square&logo=npm&logoColor=F4ACB7" />
   <img src="https://img.shields.io/badge/Jupyter-161B22?style=flat-square&logo=jupyter&logoColor=F4ACB7" />
+  <img src="https://img.shields.io/badge/Firebase-161B22?style=flat-square&logo=firebase&logoColor=F4ACB7" />
+  <img src="https://img.shields.io/badge/Chrome_DevTools-161B22?style=flat-square&logo=googlechrome&logoColor=F4ACB7" />
+  <img src="https://img.shields.io/badge/GitHub_Copilot-161B22?style=flat-square&logo=githubcopilot&logoColor=F4ACB7" />
+  <img src="https://img.shields.io/badge/Cursor-161B22?style=flat-square&logo=cursor&logoColor=F4ACB7" />
+  <img src="https://img.shields.io/badge/Vercel-161B22?style=flat-square&logo=vercel&logoColor=F4ACB7" />
+  <img src="https://img.shields.io/badge/Netlify-161B22?style=flat-square&logo=netlify&logoColor=F4ACB7" />
+  <img src="https://img.shields.io/badge/Shopify-161B22?style=flat-square&logo=shopify&logoColor=F4ACB7" />
 </p>
 
-## Design & Creative Tools
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Figma-161B22?style=flat-square&logo=figma&logoColor=F4ACB7" />
-  <img src="https://img.shields.io/badge/Canva-161B22?style=flat-square&logo=canva&logoColor=F4ACB7" />
-  <img src="https://img.shields.io/badge/Photoshop-161B22?style=flat-square&logo=adobephotoshop&logoColor=F4ACB7" />
-  <img src="https://img.shields.io/badge/CapCut-161B22?style=flat-square&logo=capcut&logoColor=F4ACB7" />
-</p>
-
+---
 
 ## GitHub Stats & Streaks
 
