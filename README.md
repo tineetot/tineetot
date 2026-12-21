@@ -1,52 +1,81 @@
-<h1 align="center">Hi, I'm Kristine (tine)! </h1>
+
+<h1 align="center">Hi, I'm Kristine (tine)!</h1>
 
 <p align="center">
-  <img src="assets/sylveon.gif" alt="Animated Sylveon" height="85" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=17&duration=3200&pause=1300&color=D96C86&center=true&vCenter=true&width=540&height=45&lines=Building+small+ideas+into+projects;Exploring+web+development+%26+AI;Learning+in+public%2C+one+step+at+a+time" alt="Building small ideas into projects. Exploring web development and AI. Learning in public, one step at a time." />
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=17&amp;duration=3200&amp;pause=1300&amp;color=D96C86&amp;center=true&amp;vCenter=true&amp;width=540&amp;height=45&amp;lines=Building+small+ideas+into+projects;Exploring+web+development%2C+data+%26+AI;Learning+in+public%2C+one+step+at+a+time" alt="Building small ideas into projects. Exploring web development, data and AI. Learning in public, one step at a time." />
+  <b>BSIT Student · Mobile & Web Applications · Philippines</b><br />
+  A little space for the things I'm building, learning, and exploring.
 </p>
 
-<p align="center">
-  <b>BSIT student · Mobile &amp; Web Applications · Philippines</b><br />
-  A little space for the things I'm building and learning along the way.
-</p>
+---
 
 ## A Little About Me
 
-I'm a second-year **BS Information Technology** student specializing in **Mobile & Web Applications** at **National University – MOA**.
+Hi! I'm Kristine, a BS Information Technology student specializing in Mobile & Web Applications at National University – MOA.
 
-I enjoy turning lessons into projects I can actually use—from Pokémon-themed Java applications to a personal digital scrapbook. I like giving those projects a thoughtful interface and a bit of personality while figuring out how everything works behind the scenes.
+I enjoy coding, designing, and exploring different areas of technology. I'm interested in both front-end and back-end development, with the goal of becoming a full-stack developer. Lately, I've been focusing more on AI engineering and exploring how I can bring it together with my interests in software development and design.
 
-This profile is where I share that progress, including the small projects that help me try something new.
+Outside of coding, I enjoy gaming, creative projects, and finding new things to learn. This is where I share some of the things I make along the way!
 
-## A Few Things I've Made
+## Things I've Built
 
-| Project | A little about it | Explore |
+| Project | Description | Explore |
 | --- | --- | --- |
-| **A Little Somewhere** | A personal digital scrapbook for journaling, planning, reflection, and everyday memories. | [Try it online](https://alittlesomewhere.vercel.app/) |
-| **Pokémon Priority Battle Arena** | A Java console-based Pokémon battle simulator built for a Data Structures and Algorithms project. Uses a custom max-heap to prioritize battle actions based on move priority, Pokémon speed, and action order. | [Repository](PASTE_POKEMON_ARENA_REPOSITORY_LINK_HERE) |
-| **Vantage – Portfolio Management System** | A Java Swing desktop application designed to help users organize and manage their portfolios. Contributed as one of the two coders, working on implementing the application's features and interface. | [Repository](https://github.com/cymriccc/Portfolio-Management-System) |
-| **SecurePass** | A JavaScript practice project for generating random password options with adjustable length and character toggles. | [Repository](https://github.com/tineetot/Password-Generator) |
+| **A Little Somewhere** | A personal web application for journaling, planning, reflection, and keeping everyday memories in one place. | [Live Demo](https://alittlesomewhere.vercel.app/) · [Repository](https://github.com/tineetot/ALittleSomewhere) |
+| **Pokémon Priority Battle Arena** | A Java console-based Pokémon battle simulator built for a Data Structures and Algorithms project. Uses a custom MaxHeap to determine battle turns based on move priority, Pokémon speed, and action order. | [Repository](https://github.com/tineetot/PokemonPriorityBattleArena) |
+| **Vantage – Portfolio Management System** | A Java Swing desktop application developed as a group project to help users organize and manage their portfolios. Contributed as one of the two lead coders. | [Repository](https://github.com/cymriccc/portfolio-management-system) |
+| **Pixelia Games** | A game development project created during my first year, combining programming fundamentals with game development. | [Repository](https://github.com/tineetot/Pixelia-Games) |
+| **baerigoodbite** | An Android food ordering application developed using Java and XML. Features food selection, order details, price calculation, and order receipts. | [Repository](https://github.com/tineetot/baerigoodbite) |
 
-## Languages & Tools
+---
 
-Tools I'm using and learning through coursework and personal projects.
+## Languages & Technologies
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Java-161B22?style=flat-square&logo=openjdk&logoColor=F4ACB7" alt="Java" />
-  <img src="https://img.shields.io/badge/Python-161B22?style=flat-square&logo=python&logoColor=F4ACB7" alt="Python" />
-  <img src="https://img.shields.io/badge/JavaScript-161B22?style=flat-square&logo=javascript&logoColor=F4ACB7" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/React-161B22?style=flat-square&logo=react&logoColor=F4ACB7" alt="React" />
-  <img src="https://img.shields.io/badge/Vite-161B22?style=flat-square&logo=vite&logoColor=F4ACB7" alt="Vite" />
-  <img src="https://img.shields.io/badge/HTML5-161B22?style=flat-square&logo=html5&logoColor=F4ACB7" alt="HTML5" />
-  <img src="https://img.shields.io/badge/CSS3-161B22?style=flat-square&logo=css3&logoColor=F4ACB7" alt="CSS3" />
-  <img src="https://img.shields.io/badge/MySQL-161B22?style=flat-square&logo=mysql&logoColor=F4ACB7" alt="MySQL" />
-  <img src="https://img.shields.io/badge/Git-161B22?style=flat-square&logo=git&logoColor=F4ACB7" alt="Git" />
-  <img src="https://img.shields.io/badge/GitHub-161B22?style=flat-square&logo=github&logoColor=F4ACB7" alt="GitHub" />
-  <img src="https://img.shields.io/badge/VS_Code-161B22?style=flat-square&logo=visualstudiocode&logoColor=F4ACB7" alt="VS Code" />
+  <img src="https://img.shields.io/badge/Java-161B22?style=flat-square&logo=openjdk&logoColor=F4ACB7" />
+  <img src="https://img.shields.io/badge/Python-161B22?style=flat-square&logo=python&logoColor=F4ACB7" />
+  <img src="https://img.shields.io/badge/JavaScript-161B22?style=flat-square&logo=javascript&logoColor=F4ACB7" />
+  <img src="https://img.shields.io/badge/TypeScript-161B22?style=flat-square&logo=typescript&logoColor=F4ACB7" />
+  <img src="https://img.shields.io/badge/PHP-161B22?style=flat-square&logo=php&logoColor=F4ACB7" />
+  <img src="https://img.shields.io/badge/SQL-161B22?style=flat-square&logo=mysql&logoColor=F4ACB7" />
+  <img src="https://img.shields.io/badge/HTML5-161B22?style=flat-square&logo=html5&logoColor=F4ACB7" />
+  <img src="https://img.shields.io/badge/CSS3-161B22?style=flat-square&logo=css3&logoColor=F4ACB7" />
+  <img src="https://img.shields.io/badge/XML-161B22?style=flat-square&logo=xml&logoColor=F4ACB7" />
+  <img src="https://img.shields.io/badge/React-161B22?style=flat-square&logo=react&logoColor=F4ACB7" />
+  <img src="https://img.shields.io/badge/Vite-161B22?style=flat-square&logo=vite&logoColor=F4ACB7" />
+  <img src="https://img.shields.io/badge/Node.js-161B22?style=flat-square&logo=nodedotjs&logoColor=F4ACB7" />
+  <img src="https://img.shields.io/badge/Tailwind_CSS-161B22?style=flat-square&logo=tailwindcss&logoColor=F4ACB7" />
+  <img src="https://img.shields.io/badge/Bootstrap-161B22?style=flat-square&logo=bootstrap&logoColor=F4ACB7" />
+  <img src="https://img.shields.io/badge/MySQL-161B22?style=flat-square&logo=mysql&logoColor=F4ACB7" />
 </p>
+
+---
+
+## Development Tools & Platforms
+
+<p align="center">
+  <img src="https://img.shields.io/badge/VS_Code-161B22?style=flat-square&logo=visualstudiocode&logoColor=F4ACB7" />
+  <img src="https://img.shields.io/badge/IntelliJ_IDEA-161B22?style=flat-square&logo=intellijidea&logoColor=F4ACB7" />
+  <img src="https://img.shields.io/badge/Android_Studio-161B22?style=flat-square&logo=androidstudio&logoColor=F4ACB7" />
+  <img src="https://img.shields.io/badge/Git-161B22?style=flat-square&logo=git&logoColor=F4ACB7" />
+  <img src="https://img.shields.io/badge/GitHub-161B22?style=flat-square&logo=github&logoColor=F4ACB7" />
+  <img src="https://img.shields.io/badge/MySQL_Workbench-161B22?style=flat-square&logo=mysql&logoColor=F4ACB7" />
+  <img src="https://img.shields.io/badge/Google_Colab-161B22?style=flat-square&logo=googlecolab&logoColor=F4ACB7" />
+  <img src="https://img.shields.io/badge/Jupyter-161B22?style=flat-square&logo=jupyter&logoColor=F4ACB7" />
+</p>
+
+## Design & Creative Tools
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Figma-161B22?style=flat-square&logo=figma&logoColor=F4ACB7" />
+  <img src="https://img.shields.io/badge/Canva-161B22?style=flat-square&logo=canva&logoColor=F4ACB7" />
+  <img src="https://img.shields.io/badge/Photoshop-161B22?style=flat-square&logo=adobephotoshop&logoColor=F4ACB7" />
+  <img src="https://img.shields.io/badge/CapCut-161B22?style=flat-square&logo=capcut&logoColor=F4ACB7" />
+</p>
+
 
 ## GitHub Stats & Streaks
 
@@ -80,4 +109,3 @@ Tools I'm using and learning through coursework and personal projects.
 </picture>
 
 <br />
-
